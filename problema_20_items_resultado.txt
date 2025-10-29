@@ -1,0 +1,31 @@
+======================================================================
+RESULTADOS DEL ALGORITMO GENÉTICO DE CHU-BEASLEY
+======================================================================
+
+Problema: Problema de la Mochila - 20 Items (Ejemplo)
+Archivo: datos/problema_20_items.json
+
+PARÁMETROS DEL ALGORITMO:
+  - Tamaño de población: 30
+  - Generaciones ejecutadas: 200
+  - Tamaño del torneo: 3
+  - Ratio de infactibles inicial: 5.0%
+
+MEJOR SOLUCIÓN ENCONTRADA:
+  - Valor objetivo (Z): 139.00
+  - Restricción 1: 100.00 / 100
+  - Restricción 2: 57.00 / 60
+  - Ítems seleccionados: 13 / 20
+  - Factibilidad: SÍ
+
+ÍTEMS EN LA MOCHILA:
+  Índices: [1, 2, 4, 6, 8, 9, 10, 11, 14, 15, 16, 18, 19]
+
+VECTOR SOLUCIÓN:
+  [0, 1, 1, 0, 1, 0, 1, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 0, 1, 1]
+
+EVOLUCIÓN DEL ALGORITMO:
+  Generaciones totales: 201
+  Mejor fitness inicial: 106.00
+  Mejor fitness final: 139.00
+  Mejora total: 33.00

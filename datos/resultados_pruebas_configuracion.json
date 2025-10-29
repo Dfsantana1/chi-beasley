@@ -1,0 +1,178 @@
+{
+  "fecha": "2025-10-28 23:01:58",
+  "problema": "problema_20_items.json",
+  "configuraciones_probadas": 9,
+  "mejor_configuracion": {
+    "fitness_promedio": 139.0,
+    "fitness_mejor": 139,
+    "fitness_factible_promedio": 139.0,
+    "tiempo_promedio": 0.5766723155975342,
+    "factibles": 3,
+    "total_ejecuciones": 3,
+    "nombre": "Config 1: B\u00e1sica Peque\u00f1a",
+    "params": {
+      "population_size": 30,
+      "max_generations": 200,
+      "tournament_size": 3,
+      "infeasible_ratio": 0.05,
+      "improvement_iterations": 10,
+      "use_probabilistic_tournament": false
+    }
+  },
+  "todos_resultados": [
+    {
+      "fitness_promedio": 139.0,
+      "fitness_mejor": 139,
+      "fitness_factible_promedio": 139.0,
+      "tiempo_promedio": 0.5766723155975342,
+      "factibles": 3,
+      "total_ejecuciones": 3,
+      "nombre": "Config 1: B\u00e1sica Peque\u00f1a",
+      "params": {
+        "population_size": 30,
+        "max_generations": 200,
+        "tournament_size": 3,
+        "infeasible_ratio": 0.05,
+        "improvement_iterations": 10,
+        "use_probabilistic_tournament": false
+      }
+    },
+    {
+      "fitness_promedio": 139.0,
+      "fitness_mejor": 139,
+      "fitness_factible_promedio": 139.0,
+      "tiempo_promedio": 0.5997669696807861,
+      "factibles": 3,
+      "total_ejecuciones": 3,
+      "nombre": "Config 2: Poblaci\u00f3n Media",
+      "params": {
+        "population_size": 50,
+        "max_generations": 200,
+        "tournament_size": 3,
+        "infeasible_ratio": 0.05,
+        "improvement_iterations": 10,
+        "use_probabilistic_tournament": false
+      }
+    },
+    {
+      "fitness_promedio": 139.0,
+      "fitness_mejor": 139,
+      "fitness_factible_promedio": 139.0,
+      "tiempo_promedio": 0.656035582224528,
+      "factibles": 3,
+      "total_ejecuciones": 3,
+      "nombre": "Config 3: Poblaci\u00f3n Grande",
+      "params": {
+        "population_size": 100,
+        "max_generations": 200,
+        "tournament_size": 3,
+        "infeasible_ratio": 0.05,
+        "improvement_iterations": 10,
+        "use_probabilistic_tournament": false
+      }
+    },
+    {
+      "fitness_promedio": 139.0,
+      "fitness_mejor": 139,
+      "fitness_factible_promedio": 139.0,
+      "tiempo_promedio": 1.5276957352956135,
+      "factibles": 3,
+      "total_ejecuciones": 3,
+      "nombre": "Config 4: M\u00e1s Generaciones",
+      "params": {
+        "population_size": 50,
+        "max_generations": 500,
+        "tournament_size": 3,
+        "infeasible_ratio": 0.05,
+        "improvement_iterations": 10,
+        "use_probabilistic_tournament": false
+      }
+    },
+    {
+      "fitness_promedio": 139.0,
+      "fitness_mejor": 139,
+      "fitness_factible_promedio": 139.0,
+      "tiempo_promedio": 0.6179167429606119,
+      "factibles": 3,
+      "total_ejecuciones": 3,
+      "nombre": "Config 5: Torneo Grande",
+      "params": {
+        "population_size": 50,
+        "max_generations": 200,
+        "tournament_size": 5,
+        "infeasible_ratio": 0.05,
+        "improvement_iterations": 10,
+        "use_probabilistic_tournament": false
+      }
+    },
+    {
+      "fitness_promedio": 139.0,
+      "fitness_mejor": 139,
+      "fitness_factible_promedio": 139.0,
+      "tiempo_promedio": 1.3387582302093506,
+      "factibles": 3,
+      "total_ejecuciones": 3,
+      "nombre": "Config 6: M\u00e1s Mejora Local",
+      "params": {
+        "population_size": 50,
+        "max_generations": 200,
+        "tournament_size": 3,
+        "infeasible_ratio": 0.05,
+        "improvement_iterations": 20,
+        "use_probabilistic_tournament": false
+      }
+    },
+    {
+      "fitness_promedio": 139.0,
+      "fitness_mejor": 139,
+      "fitness_factible_promedio": 139.0,
+      "tiempo_promedio": 0.6025190353393555,
+      "factibles": 3,
+      "total_ejecuciones": 3,
+      "nombre": "Config 7: Torneo Probabil\u00edstico",
+      "params": {
+        "population_size": 50,
+        "max_generations": 200,
+        "tournament_size": 3,
+        "infeasible_ratio": 0.05,
+        "improvement_iterations": 10,
+        "use_probabilistic_tournament": true,
+        "tournament_prob": 0.8
+      }
+    },
+    {
+      "fitness_promedio": 139.0,
+      "fitness_mejor": 139,
+      "fitness_factible_promedio": 139.0,
+      "tiempo_promedio": 0.602012554804484,
+      "factibles": 3,
+      "total_ejecuciones": 3,
+      "nombre": "Config 8: M\u00e1s Infactibles",
+      "params": {
+        "population_size": 50,
+        "max_generations": 200,
+        "tournament_size": 3,
+        "infeasible_ratio": 0.06,
+        "improvement_iterations": 10,
+        "use_probabilistic_tournament": false
+      }
+    },
+    {
+      "fitness_promedio": 139.0,
+      "fitness_mejor": 139,
+      "fitness_factible_promedio": 139.0,
+      "tiempo_promedio": 1.4816029071807861,
+      "factibles": 3,
+      "total_ejecuciones": 3,
+      "nombre": "Config 9: \u00d3PTIMA (Balanceada)",
+      "params": {
+        "population_size": 50,
+        "max_generations": 300,
+        "tournament_size": 4,
+        "infeasible_ratio": 0.05,
+        "improvement_iterations": 15,
+        "use_probabilistic_tournament": false
+      }
+    }
+  ]
+}
